@@ -13,4 +13,31 @@ Skill側からユーザーに対してアクションを求める場合は、画
 
 ---
 
+## 利用している音声データ
+
+Alexaはまだ日本語に対応していないため、このハンズオンでは事前に用意した音声データを利用しています。
+音声データはAmazon Pollyを利用して作成しています。
+
+AlexaではSSMLを利用することができるため、`audio`タグで音声ファイルを指定して再生してます。  
+
+
+**音声データの注意**
+
+[SSMLのaudio](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/speech-synthesis-markup-language-ssml-reference#audio)
+
+- httpsでアクセス可能なこと
+- センシティブな情報は含んでいない
+- mp3形式であること
+- 90秒以下
+- bit rateは48 kbps
+- sample rateは16000 Hz
+
+Alexa向きな形式に変換コマンド
+
+```
+ffmpeg -i <input-file> -ac 2 -codec:a libmp3lame -b:a 48k -ar 16000 <output-file.mp3>
+```
+
+---
+
 [Home](Home)
