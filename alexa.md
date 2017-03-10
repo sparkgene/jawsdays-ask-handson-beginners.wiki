@@ -13,6 +13,7 @@ Amazon.comのアカウントでログインしてください。
 Amazon Echoのセットアップウィザードが始まりますが、
 ![alexa](images/alexa/alexa_02.png)
 ここは無視して、http://alexa.amazon.com/spa/index.html#cards を開きます
+URLを直接入力しても何度もセットアップウィザードが実行されてしまう場合は、 下の `echosimを使う` に進んでください。
 
 ![alexa](images/alexa/alexa_03.png)
 
@@ -21,6 +22,33 @@ Amazon Echoのセットアップウィザードが始まりますが、
 ![alexa](images/alexa/alexa_04.png)
 
 ---
+
+### Skillを確認する
+
+メニューの `Skills`をクリックします。
+
+![alexa](images/alexa/alexa_10.png)
+
+---
+
+利用できるSkillが表示されますが、右上の`your skills`をクリックして、自分のEchoに登録されているSkillの一覧を表示します。
+
+![alexa](images/alexa/alexa_11.png)
+
+---
+
+開発版のSkillはココに表示されています。
+インストールしたSkillもココに表示されます。
+
+![alexa](images/alexa/alexa_12.png)
+
+クリックして詳細を開くとinvocation nameなどが確認できます。
+
+![alexa](images/alexa/alexa_13.png)
+
+---
+
+## echosimを使う
 
 次に、Alexa Voice Serviceを利用して作られた、Alexaのシミュレータを開きます。   
 https://echosim.io/
@@ -49,31 +77,9 @@ echosim が使える状態になりました。
 ---
 
 試しにAlexa Appに戻ってリロードしてみると、echosimがデバイスとして追加されているのがわかります。
+（先程、何度もウィザードが実行されていた人は、今度は表示できるはずです）
 
 ![alexa](images/alexa/alexa_09.png)
-
-## Skillを使う
-
-メニューの `Skills`をクリックします。
-
-![alexa](images/alexa/alexa_10.png)
-
----
-
-利用できるSkillが表示されますが、右上の`your skills`をクリックして、自分のEchoに登録されているSkillの一覧を表示します。
-
-![alexa](images/alexa/alexa_11.png)
-
----
-
-開発版のSkillはココに表示されています。
-インストールしたSkillもココに表示されます。
-
-![alexa](images/alexa/alexa_12.png)
-
-クリックして詳細を開くとinvocation nameなどが確認できます。
-
-![alexa](images/alexa/alexa_13.png)
 
 ---
 
