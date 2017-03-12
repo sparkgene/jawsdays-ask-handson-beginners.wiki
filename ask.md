@@ -1,7 +1,10 @@
 # Skillの登録
 
 Amazon Developerのサイトを開きます。  
+Amazon.comのアカウントで認証してください。
 https://developer.amazon.com/edw/home.html#/
+
+初めて利用する場合は、デベロッパーのアカウントの作成を求められるので、必要な情報を入力してアカウントの作成を行ってください。
 
 Alexa Skills Kitの`Get Started`をクリックします。
 ![ask](images/ask/ask_01.png)
